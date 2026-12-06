@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=140&section=header&text=UTTAM&fontColor=ffffff&fontSize=52&fontAlignY=40&desc=AI%20%2F%20ML%20ENGINEER&descAlignY=62&descSize=16" width="100%" alt="header"/>
 
-### `"I teach machines to read, see and reason."`
+## `"I teach machines to read, see and reason."`
 
 </div>
 
