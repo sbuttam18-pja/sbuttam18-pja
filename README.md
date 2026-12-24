@@ -1,64 +1,35 @@
 <div align="center">
 
-# Uttam SB
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=180&section=header&text=Uttam%20SB&fontColor=FFFFFF&fontSize=48&fontAlignY=38" alt="Uttam SB" />
 
 ### Aspiring AI/ML Engineer · Bengaluru, India
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=520&height=40&lines=AI%2FML+Engineer+in+Progress;Building+Intelligent+AI+Applications;Exploring+LLMs+and+Generative+AI;Computer+Vision+%7C+NLP+%7C+Deep+Learning;Learning+Through+Open+Source" alt="AI/ML Engineer in progress: building intelligent AI applications" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=520&height=40&lines=AI%2FML+Engineer+in+Progress;Building+Intelligent+AI+Applications;Exploring+LLMs+and+Generative+AI;Computer+Vision+%7C+NLP+%7C+Deep+Learning;Learning+Through+Open+Source" alt="AI/ML Engineer in progress" />
 
 **I turn models into applications people can actually use.**
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,opencv,sklearn,fastapi,git&theme=dark" alt="Python, PyTorch, OpenCV, scikit-learn, FastAPI, Git" />
-
-[LinkedIn](https://linkedin.com/in/uttam-sb-aiml) · [Email](mailto:sbuttam18@gmail.com) · [Repositories](https://github.com/sbuttam18-pja?tab=repositories)
+[About](#about-me) · [Stack](#tech-stack) · [Projects](#featured-projects) · [Open Source](#open-source-journey) · [Analytics](#github-analytics) · [Connect](#connect)
 
 </div>
 
----
-
 ## About Me
 
-I'm an Information Science and Engineering undergraduate at **M. S. Ramaiah University of Applied Sciences** (2025–2029), focused on building practical AI/ML systems.
+I'm an Information Science and Engineering undergraduate at **M. S. Ramaiah University of Applied Sciences** (2025–2029), building practical AI/ML systems from model to interface.
 
-- I work across **Computer Vision, NLP and Reinforcement Learning**, using **PyTorch** and **Hugging Face**.
-- I'm exploring **LLM applications, RAG pipelines and AI agents**.
-- I learn by shipping projects, practising problem solving and reading the source of established libraries.
-
----
+- 🔭 **Building:** applications in Computer Vision, NLP and Reinforcement Learning
+- 🧠 **Exploring:** LLM applications, RAG pipelines and AI agents
+- 🤝 **Aiming for:** meaningful contributions to established open-source libraries
 
 ## Tech Stack
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,cpp&theme=dark" alt="Python, C++" />
-<img src="https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=mysql&logoColor=58A6FF" alt="SQL" />
-
-**Machine Learning and Deep Learning**
-
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark" alt="PyTorch, scikit-learn, OpenCV" />
-
-<img src="https://img.shields.io/badge/Hugging_Face-161B22?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" /> <img src="https://img.shields.io/badge/MediaPipe-161B22?style=for-the-badge&logo=mediapipe&logoColor=58A6FF" alt="MediaPipe" />
-
-**Generative AI and Agents**
-
-<img src="https://img.shields.io/badge/Transformers-161B22?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Transformers" /> <img src="https://img.shields.io/badge/LLMs-161B22?style=for-the-badge" alt="LLMs" /> <img src="https://img.shields.io/badge/RAG-161B22?style=for-the-badge" alt="RAG" /> <img src="https://img.shields.io/badge/LangChain-161B22?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/AI_Agents-161B22?style=for-the-badge" alt="AI Agents" /> <img src="https://img.shields.io/badge/Agentic_AI-161B22?style=for-the-badge" alt="Agentic AI" /> <img src="https://img.shields.io/badge/Agno-161B22?style=for-the-badge" alt="Agno" />
-
-**Web and APIs**
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,html,css&theme=dark" alt="FastAPI, Flask, HTML, CSS" />
-<img src="https://img.shields.io/badge/Streamlit-161B22?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase&theme=dark" alt="MySQL, SQLite, Supabase" />
-<img src="https://img.shields.io/badge/ChromaDB-161B22?style=for-the-badge" alt="ChromaDB" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark" alt="Git, GitHub, Docker" />
-<img src="https://img.shields.io/badge/Google_Colab-161B22?style=for-the-badge&logo=googlecolab&logoColor=F9AB00" alt="Google Colab" />
-
----
+| Area | Technologies |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,mysql&theme=dark" height="40" alt="Python, C++, SQL with MySQL" /> |
+| **ML and Vision** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark" height="40" alt="PyTorch, scikit-learn, OpenCV" /><br/>Hugging Face · MediaPipe |
+| **GenAI and Agents** | Transformers · LLMs · RAG · LangChain · AI Agents · Agentic AI · Agno |
+| **Web and APIs** | <img src="https://skillicons.dev/icons?i=fastapi,flask,html,css&theme=dark" height="40" alt="FastAPI, Flask, HTML, CSS" /><br/>Streamlit |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase&theme=dark" height="40" alt="MySQL, SQLite, Supabase" /><br/>ChromaDB |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark" height="40" alt="Git, GitHub, Docker" /><br/>Google Colab |
 
 ## Featured Projects
 
@@ -66,15 +37,16 @@ I'm an Information Science and Engineering undergraduate at **M. S. Ramaiah Univ
 <tr>
 <td width="50%" valign="top">
 
-### FitVision AI
-**Real-time AI gym trainer with pose-based rep counting.**
+### 🏋️ FitVision AI
+**Real-time AI gym trainer with pose-based rep counting**
 
-`Python` `MediaPipe` `OpenCV` `Streamlit` `Groq` `gTTS` `SQLite`
+`Webcam → Pose → Joint angles → Reps → Voice coaching`
 
-- Tracks body landmarks from a live webcam feed
-- Counts reps using joint-angle thresholds across squats, push-ups, lunges, biceps curls and shoulder presses
-- Generates coaching with an LLM on Groq and speaks it aloud
-- Stores per-user workout history
+- Covers squats, push-ups, lunges, curls and shoulder presses
+- LLM coaching through Groq, spoken with gTTS
+- Per-user workout history in SQLite
+
+`Python` `MediaPipe` `OpenCV` `Streamlit`
 
 [**View repository →**](https://github.com/sbuttam18-pja/fitvision-ai)
 <!-- Live demo (check it loads, then uncomment):
@@ -83,16 +55,16 @@ I'm an Information Science and Engineering undergraduate at **M. S. Ramaiah Univ
 </td>
 <td width="50%" valign="top">
 
-### SnapClass
-**Attendance using face and voice recognition.**
+### 🎓 SnapClass
+**Attendance using face and voice recognition**
 
-`Python` `dlib` `Resemblyzer` `Librosa` `scikit-learn` `Streamlit` `Supabase`
+`Face / Voice → Embeddings → Matching → Attendance`
 
-- Matches dlib face embeddings with an SVM and a distance check
-- Identifies speakers by voice-embedding similarity
-- Separate teacher and student portals
-- QR code and join-link class enrollment
-- Hashes teacher passwords with bcrypt
+- dlib face embeddings with SVM matching
+- Speaker identification with Resemblyzer
+- Teacher and student portals with QR enrollment
+
+`Python` `dlib` `Librosa` `Streamlit` `Supabase`
 
 [**View repository →**](https://github.com/sbuttam18-pja/intelligent-ai-attendance)
 <!-- Live demo (check it loads, then uncomment):
@@ -103,30 +75,32 @@ I'm an Information Science and Engineering undergraduate at **M. S. Ramaiah Univ
 <tr>
 <td width="50%" valign="top">
 
-### T5 Text Summarizer
-**Abstractive dialogue summarization, from training to web app.**
+### 📝 T5 Text Summarizer
+**Abstractive dialogue summarization, from training to web app**
 
-`Python` `PyTorch` `Transformers` `T5` `FastAPI` `HTML` `CSS` `JavaScript`
+`Dialogue → Cleaning → Tokenizer → T5 → Summary`
 
-- Fine-tuned `t5-small` on a subset of the SAMSum dataset
-- Cleans and tokenizes dialogue input
-- Generates summaries with beam search
-- Serves inference through FastAPI with a web interface
+- `t5-small` fine-tuned on a SAMSum subset
+- Beam search generation
+- FastAPI inference with a web interface
+
+`Python` `PyTorch` `Transformers` `FastAPI` `JavaScript`
 
 [**View repository →**](https://github.com/sbuttam18-pja/t5-text-summarizer)
 
 </td>
 <td width="50%" valign="top">
 
-### Flappy Bird DQN
-**A reinforcement learning agent that learns to play Flappy Bird.**
+### 🐦 Flappy Bird DQN
+**An agent that learns to play through reinforcement learning**
 
-`Python` `PyTorch` `Gymnasium` `DQN`
+`State → Q-network → Action → Reward → Replay`
 
-- Neural network estimates Q-values from a 12-feature game state
-- Experience replay buffer for decorrelated mini-batches
-- Separate target network for stabler learning targets
+- Estimates Q-values from a 12-feature state
+- Experience replay and a separate target network
 - Epsilon-greedy exploration with decay
+
+`Python` `PyTorch` `Gymnasium`
 
 [**View repository →**](https://github.com/sbuttam18-pja/flappy-bird-dqn-reinforcement-learning)
 
@@ -134,45 +108,37 @@ I'm an Information Science and Engineering undergraduate at **M. S. Ramaiah Univ
 </tr>
 </table>
 
-**More work:** [LangChain RAG pipeline](https://github.com/sbuttam18-pja/LangChain-RAG-Implementation) · [Agno multi-agent app](https://github.com/sbuttam18-pja/agno-multi-agent-ai) · [Vanilla GAN and DCGAN](https://github.com/sbuttam18-pja/Vanilla-gan-and-dcgan) · [CIFAR-10 CNN](https://github.com/sbuttam18-pja/CNN-CIFAR10-Image-Classification)
-
----
+**More work:** [LangChain RAG](https://github.com/sbuttam18-pja/LangChain-RAG-Implementation) · [Agno multi-agent app](https://github.com/sbuttam18-pja/agno-multi-agent-ai) · [GAN and DCGAN](https://github.com/sbuttam18-pja/Vanilla-gan-and-dcgan) · [CIFAR-10 CNN](https://github.com/sbuttam18-pja/CNN-CIFAR10-Image-Classification)
 
 ## Open Source Journey
 
-I'm working towards my first pull requests in the libraries I build with.
-
 | Project | Current involvement |
-|---|---|
-| [Hugging Face Transformers](https://github.com/huggingface/transformers) | Volunteered to investigate ONNX item 8 in the exporter bug tracker, [issue #51306](https://github.com/huggingface/transformers/issues/51306) |
-| [PyTorch](https://github.com/pytorch/pytorch) | Studying the codebase through [my fork](https://github.com/sbuttam18-pja/pytorch) |
-
----
+|:--|:--|
+| [**Hugging Face Transformers**](https://github.com/huggingface/transformers) | Volunteered to investigate ONNX item 8 in [issue #51306](https://github.com/huggingface/transformers/issues/51306) |
+| [**PyTorch**](https://github.com/pytorch/pytorch) | Studying the codebase through [my fork](https://github.com/sbuttam18-pja/pytorch) |
 
 ## GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sbuttam18-pja&show_icons=true&theme=github_dark&hide_border=true" alt="Uttam SB's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sbuttam18-pja&show_icons=true&hide_rank=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sbuttam18-pja&layout=compact&langs_count=6&hide=jupyter%20notebook&theme=github_dark&hide_border=true" alt="Most used languages, excluding notebooks" />
 
-<img src="https://streak-stats.demolab.com?user=sbuttam18-pja&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=sbuttam18-pja&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sbuttam18-pja&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-
-[View contribution history on GitHub](https://github.com/sbuttam18-pja)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sbuttam18-pja&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" />
 
 </div>
 
----
-
 ## Achievements
 
-| Problem Solving | Consistency | Academics |
+<div align="center">
+
+| 💻 Problem Solving | 🔥 Consistency | 🎯 Academics |
 |:---:|:---:|:---:|
 | **85+ problems**<br/>C++, MySQL, Pandas | **LeetCode 50 Days Badge**<br/>2026 | **8.52 / 10 CGPA**<br/>MSRUAS |
 
----
+</div>
 
 ## Connect
 
@@ -183,5 +149,7 @@ I'm working towards my first pull requests in the libraries I build with.
 <a href="mailto:sbuttam18@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" /></a>
 
 **Open to AI/ML internships, collaboration and open-source mentorship.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=100&section=footer" alt="" />
 
 </div>
