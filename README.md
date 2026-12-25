@@ -14,7 +14,7 @@
 
 ## About Me
 
-I'm an Information Science and Engineering undergraduate at **M. S. Ramaiah University of Applied Sciences** (2025–2029), building practical AI/ML systems from model to interface.
+I'm an undergraduate at M. S. Ramaiah University of Applied Sciences (2025–2029), focused on building practical AI/ML systems, from model development to deployment and user interfaces.
 
 - 🔭 **Building:** applications in Computer Vision, NLP and Reinforcement Learning
 - 🧠 **Exploring:** LLM applications, RAG pipelines and AI agents
