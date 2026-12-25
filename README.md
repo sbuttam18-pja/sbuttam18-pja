@@ -25,9 +25,9 @@ I'm an Information Science and Engineering undergraduate at **M. S. Ramaiah Univ
 | Area | Technologies |
 |:--|:--|
 | **Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,mysql&theme=dark" height="40" alt="Python, C++, SQL with MySQL" /> |
-| **ML and Vision** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark" height="40" alt="PyTorch, scikit-learn, OpenCV" /><br/>Hugging Face · MediaPipe |
-| **GenAI and Agents** | Transformers · LLMs · RAG · LangChain · AI Agents · Agentic AI · Agno |
-| **Web and APIs** | <img src="https://skillicons.dev/icons?i=fastapi,flask,html,css&theme=dark" height="40" alt="FastAPI, Flask, HTML, CSS" /><br/>Streamlit |
+| **ML and Vision** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" height="40" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /><br/>MediaPipe |
+| **GenAI and Agents** | <img src="https://github.com/huggingface.png?size=80" height="40" alt="Hugging Face" title="Hugging Face" /> <img src="https://github.com/langchain-ai.png?size=80" height="40" alt="LangChain" title="LangChain" /> <img src="https://github.com/agno-agi.png?size=80" height="40" alt="Agno" title="Agno" /><br/>Transformers · LLMs · RAG · AI Agents · Agentic AI |
+| **Web and APIs** | <img src="https://skillicons.dev/icons?i=fastapi,flask,html,css&theme=dark" height="40" alt="FastAPI, Flask, HTML, CSS" /> <img src="https://github.com/streamlit.png?size=80" height="40" alt="Streamlit" title="Streamlit" /> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase&theme=dark" height="40" alt="MySQL, SQLite, Supabase" /><br/>ChromaDB |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark" height="40" alt="Git, GitHub, Docker" /><br/>Google Colab |
 
